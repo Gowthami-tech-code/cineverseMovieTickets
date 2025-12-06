@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CineVerse Movie Tickets</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+    <header class="header" style="margin-bottom:20px;">
+        <div class="container">
+            <h1 class="header-title">Book Your Movie Tickets</h1>
+            <button id="header-wishlist-button" class="wishlist-button" aria-label="Open wishlist">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                </svg>
+                <span id="wishlist-count-badge" class="wishlist-count hidden">0</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="main-content container" style="margin-top:20px;">
+        <div id="list-view">
+            <div class="search-bar-container">
+                <input id="search-input" style="padding-top:10px;" type="text" placeholder=" Search for a movie..." class="search-input" />
+            </div>
+            <div id="movie-grid" class="movie-grid"></div>
+        </div>
+
+        <div id="details-view" class="hidden">
+        </div>
+    </main>
+
+    <div id="wishlist-overlay" class="hidden"></div>
+    <div id="wishlist-sidebar">
+        <div class="wishlist-header">
+            <h2>My Wishlist</h2>
+            <button id="close-wishlist-btn" class="close-wishlist-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </button>
+        </div>
+        <div id="wishlist-content" class="wishlist-content">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
