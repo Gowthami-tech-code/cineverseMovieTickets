@@ -75,7 +75,7 @@ document.addEventListener('DOMContentLoaded', () => {
             id: 'p8',
             title: 'Darling',
             description: 'A young man tries to win the heart of his childhood sweetheart, but faces competition from another suitor and must overcome various comical and emotional challenges to prove his love.',
-            posterUrl: 'Darling.jpg',
+            posterUrl: 'Darling1.jpg',
             rating: 7.1,
             genre: ['Comedy', 'Romance', 'Drama'],
             year: 2010,
